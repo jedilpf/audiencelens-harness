@@ -24,14 +24,6 @@ AudienceLens Harness is a **self-contained, zero-dependency skill pack** that en
 
 Unlike simply asking an LLM for feedback, AudienceLens runs **multiple behavior-driven personas in isolation**, then applies **structured cross-examination** on top-3 controversies, tracks stance revisions with full provenance, and validates output quality through an **8-dimension Harness**.
 
-### Positioning
-
-| | CCGS Frameworks | AudienceLens |
-|---|---|---|
-| **Core Question** | How should this game be built? | How will different people understand, like, reject, misunderstand, or criticize this project? |
-| **Simulated Roles** | Internal production (CD, TD, Producer, QA) | External audience (players, browsers, skeptics, scouts) |
-| **Output** | Production plan | Audience review report + quality gate score |
-
 ---
 
 ## Feature Categories
@@ -255,14 +247,6 @@ MIT License — see [LICENSE](LICENSE)
 AudienceLens Harness 是一个**自包含、零依赖的技能包**，让 Claude Code / Trae AI / Cursor 类 AI 代理能够模拟多元观众面板，在投入真人测试资源**之前**对游戏、产品、着陆页、DevLog、创业方案和创意项目进行评审。
 
 与直接问 LLM 不同，AudienceLens 先**隔离运行多个行为驱动人格**，再对 top-3 争议点执行**结构化交叉质询**，追踪立场修正的完整溯源链，最后通过**8维 Harness** 验证输出质量。
-
-### 定位
-
-| | CCGS 框架 | AudienceLens |
-|---|---|---|
-| **核心问题** | 这个游戏应该怎么做？ | 不同的人会怎么理解、喜欢、拒绝、误解或批评这个项目？ |
-| **模拟角色** | 内部生产角色（创意总监、技术总监、制作人、QA） | 外部观众角色（玩家、浏览者、怀疑者、侦察官） |
-| **输出** | 生产计划 | 观众评审报告 + 质量门控评分 |
 
 ---
 

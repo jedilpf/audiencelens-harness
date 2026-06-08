@@ -5,8 +5,8 @@
 **Open-Source Multi-Agent Synthetic Audience Review Skill Pack with Quality Harness**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-0.2-green.svg)]()
-[![Skills](https://img.shields.io/badge/Skills-4-orange.svg)]()
+[![Version](https://img.shields.io/badge/Version-0.2-green.svg)](#)
+[![Skills](https://img.shields.io/badge/Skills-4-orange.svg)](#)
 
 **开源多智能体合成观众评审技能包 · 含8维质量评估体系**
 
@@ -104,16 +104,19 @@ Each persona includes:
 ### Install as Claude Code Skill
 
 ```bash
-# Copy skills to your project
-cp -r .claude/skills/* .claude/skills/
+# Copy skill files to your project's Claude config
+cp -r .claude/skills/* /path/to/your-project/.claude/skills/
 
 # Or install globally (all projects)
 cp -r .claude/skills/* ~/.claude/skills/
+
+# Windows (PowerShell)
+# Copy-Item -Recurse .claude/skills/* -Destination $env:USERPROFILE\.claude\skills\
 ```
 
 ### Run a Review
 
-```bash
+```text
 # Game review with mixed panel
 /synthetic-playtest examples/game-demo-review-input.md --focus onboarding --panel mixed
 
@@ -238,8 +241,6 @@ MIT License — see [LICENSE](LICENSE)
 
 ---
 
----
-
 <a id="中文"></a>
 
 ## 概述
@@ -328,16 +329,19 @@ Harness 是 AudienceLens 区别于普通 Prompt 包的核心——它提供**可
 ### 安装为 Claude Code Skill
 
 ```bash
-# 复制到项目目录
-cp -r .claude/skills/* .claude/skills/
+# 复制到你的项目目录
+cp -r .claude/skills/* /path/to/your-project/.claude/skills/
 
 # 或全局安装（所有项目可用）
 cp -r .claude/skills/* ~/.claude/skills/
+
+# Windows (PowerShell)
+# Copy-Item -Recurse .claude/skills/* -Destination $env:USERPROFILE\.claude\skills\
 ```
 
 ### 运行评审
 
-```bash
+```text
 # 游戏评审（混合面板）
 /synthetic-playtest examples/game-demo-review-input.md --focus onboarding --panel mixed
 
@@ -423,6 +427,21 @@ audiencelens-harness/
 | v0.3 | CLI（`audiencelens run`、`audiencelens harness evaluate`） | 计划中 |
 | v0.4 | MCP Server（5 个工具，支持程序化访问） | 计划中 |
 | v1.0 | 托管集成（朔纪平台 + 可视化报告） | 计划中 |
+
+---
+
+## 托管版本
+
+| | 开源版 | 朔纪托管版 |
+|---|---|---|
+| 安装 | 需本地配置 | 一键启动 |
+| 模型 | 自备 API Key | 托管 |
+| 输出 | Markdown / YAML | 可视化交互报告 |
+| 历史记录 | 手动管理 | 报告历史 + 版本对比 |
+| 分享 | 手动 | 私密/公开分享 |
+| 人格管理 | 手动编辑 YAML | 高级人格面板构建器 |
+
+平台功能名：**朔纪 AI 玩家评审团**
 
 ---
 
